@@ -1,0 +1,15 @@
+[lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "A", "C4", "SIM"]
+ignore = [
+    "E501",    # Line too long (handled by formatter)
+    "A002",    # Function argument shadowing builtin (common pattern for id, format params)
+    "SIM117",  # Nested with statements (acceptable pattern for file locks)
+]
+
+[lint.per-file-ignores]
+"tests/*" = ["F401", "F811"]  # Allow unused imports in tests
+
+[format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"

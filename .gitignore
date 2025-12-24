@@ -23,7 +23,10 @@ build/
 
 # IDE specific files
 .idea/
-.vscode/
+.vscode/*
+!.vscode/*.example
+.zed/*
+!.zed/*.example
 *.swp
 *.swo
 .DS_Store
@@ -40,6 +43,10 @@ logs/
 .coverage
 htmlcov/
 .pytest_cache/
+.ruff_cache/
+
+# Frontmatter validator cache
+*-cache.json
 
 # Local configuration
 config.local.json
@@ -56,5 +63,5 @@ repomix-output.txt
 repomix-output.xml
 
 # Data files
-data/db/*.db
-data/notes/*.md
+**/db/
+**/notes/
