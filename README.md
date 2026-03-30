@@ -28,6 +28,10 @@ This structure invites serendipitous discoveries as you follow trails of thought
 - Dual storage architecture (see below)
 - Synchronous operation model for simplified architecture
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/entanglr-zettelkasten-mcp).
+
 ## Examples
 
 - Knowledge creation: [A small Zettelkasten knowledge network about the Zettelkasten method itself](https://github.com/entanglr/zettelkasten-mcp/discussions/5)
